@@ -74,6 +74,13 @@
 		<property name="genderConverter" ref="genderConverter"/>
 	</bean>
 
+    <bean id="trainingProductPopulator" class="de.hybris.training.facades.populators.TrainingProductPopulator" parent="baseProductPopulator"/>
+
+    <bean parent="modifyPopulatorList">
+        <property name="list" ref="productConverter"/>
+        <property name="add" ref="trainingProductPopulator"/>
+    </bean>
+
 	<!-- Add the apparelProductPopulator to the productConverter -->
 	<bean parent="modifyPopulatorList">
 		<property name="list" ref="productConverter"/>
