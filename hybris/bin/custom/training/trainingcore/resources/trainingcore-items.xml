@@ -30,7 +30,14 @@
     <itemtypes>
 
         <!-- Add your item definitions here -->
-
+        <itemtype code="Product" autocreate="false" generate="false">
+            <attributes>
+                <attribute qualifier="note" type="localized:java.lang.String">
+                    <modifiers read="true" write="true" optional="true" search="true"/>
+                    <persistence type="property"/>
+                </attribute>
+            </attributes>
+        </itemtype>
 
         <!-- TypeGroups are for structure of this file only -->
 
